@@ -12,8 +12,8 @@ function Header() {
 
       <nav className="site-nav" aria-label="Navegacao principal">
         <a href="#">Bancos parceiros</a>
-        <a href="#">Avaliacoes</a>
-        <a href="#">Duvidas Frequentes</a>
+        <a href="#">Avaliações</a>
+        <a href="#">Dúvidas Frequentes</a>
       </nav>
 
       <a className="header-contact" href="#">

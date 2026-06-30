@@ -7,41 +7,71 @@ function HeroPrime() {
       aria-label="Apresentacao da Liberi"
     >
       <div className="hero-content">
-        <p className="hero-badge">10 anos de historia</p>
+        <p className="hero-badge">
+          <img src="/star.png" alt="" aria-hidden="true" />
+          <span>10 anos de história</span>
+        </p>
 
         <h1>
-          Transformamos sua <span className="text-green">necessidade em</span>{' '}
-          <span className="text-orange">solucao financeira.</span>
+          <span className="title-line">Transformamos sua</span>
+          <span className="title-line text-green">necessidade em</span>
+          <span className="title-line text-orange">solução financeira</span>
         </h1>
 
+        <span className="hero-divider" aria-hidden="true" />
+
         <p className="hero-description">
-          A Liberi Solucoes Financeiras nasceu com o proposito de transformar
+          A Liberi Soluções Financeiras nasceu com o propósito de transformar
           necessidades em oportunidades inteligentes.
         </p>
 
         <div className="hero-points">
           <article>
-            <h3>Transparencia</h3>
-            <p>Seguranca e credibilidade em cada etapa.</p>
+            <img src="/transparencia.png" alt="Transparência" />
+            <p>
+              Transparência, segurança
+              <br />
+              e credibilidade em cada
+              <br />
+              etapa.
+            </p>
           </article>
           <article>
-            <h3>Solucoes personalizadas</h3>
-            <p>Propostas para cada perfil e objetivo.</p>
+            <img src="/solucoes.png" alt="Soluções personalizadas" />
+            <p>
+              Soluções personalizadas
+              <br />
+              para cada perfil
+              <br />
+              e objetivo.
+            </p>
           </article>
           <article>
-            <h3>Atendimento humanizado</h3>
-            <p>Foco total na confianca que construimos juntos.</p>
+            <img src="/atendimento.png" alt="Atendimento humanizado" />
+            <p>
+              Atendimento humanizado
+              <br />
+              e foco na confiança que
+              <br />
+              construímos juntos.
+            </p>
           </article>
         </div>
 
         <div className="hero-highlight" role="note" aria-label="Destaque">
-          <strong>
-            Mais de 10 anos de experiencia no mercado e centenas de clientes
-            satisfeitos.
-          </strong>
-          <p>
-            Nosso compromisso e com o futuro e a tranquilidade de cada cliente.
-          </p>
+          <div className="hero-highlight-icon">
+            <img src="/trofeu.png" alt="Troféu" />
+          </div>
+          <div className="hero-highlight-content">
+            <strong>
+              Mais de 10 anos de experiência no mercado e centenas de clientes
+              satisfeitos.
+            </strong>
+            <p>
+              Nosso compromisso é com o futuro e a tranquilidade de cada
+              cliente.
+            </p>
+          </div>
         </div>
       </div>
 

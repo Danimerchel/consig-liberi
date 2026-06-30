@@ -1,4 +1,6 @@
-.moduleScope {}
+.moduleScope {
+    display: block;
+}
 
 :global {
     .site-header {
@@ -6,13 +8,12 @@
         border-radius: 22px;
         min-height: 82px;
         padding: 0.95rem 1.35rem;
-        box-shadow: 0 8px 22px rgba(42, 52, 33, 0.09);
+        box-shadow: 0 0 22px rgba(42, 52, 33, 0.09);
         display: flex;
         align-items: center;
-        gap: 1rem;
-        width: 100%;
-        max-width: 1120px;
+        width: calc(100% - 120px);
         margin: 0 auto;
+        margin-top: 20px;
     }
 
     .brand {
@@ -29,24 +30,27 @@
 
     .site-nav {
         margin-left: auto;
-        margin-right: auto;
+        margin-right: 90px;
         display: flex;
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 1.9rem;
+        justify-content: flex-end;
+        gap: 90px;
     }
 
     .site-nav a,
     .header-contact {
         color: #2f6b3f;
         text-decoration: none;
-        font-weight: 700;
-        font-size: 1.06rem;
+        font-weight: 600;
+        font-size: 25px;
     }
 
     .site-nav a:hover,
     .header-contact:hover {
         color: #1f502d;
+        text-decoration: underline;
+        text-underline-offset: 16px;
+        text-decoration-thickness: 4px;
     }
 
     .header-contact {
@@ -60,6 +64,7 @@
             text-align: center;
             gap: 0.65rem;
             padding: 1rem;
+            width: calc(100% - 24px);
         }
 
         .site-nav {
