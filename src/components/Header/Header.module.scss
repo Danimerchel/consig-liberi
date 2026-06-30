@@ -1,0 +1,75 @@
+.moduleScope {}
+
+:global {
+    .site-header {
+        background: #ffffff;
+        border-radius: 22px;
+        min-height: 82px;
+        padding: 0.95rem 1.35rem;
+        box-shadow: 0 8px 22px rgba(42, 52, 33, 0.09);
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+    }
+
+    .brand {
+        display: inline-flex;
+        align-items: center;
+        text-decoration: none;
+    }
+
+    .brand-logo {
+        width: min(205px, 40vw);
+        height: auto;
+        display: block;
+    }
+
+    .site-nav {
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.9rem;
+    }
+
+    .site-nav a,
+    .header-contact {
+        color: #2f6b3f;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.06rem;
+    }
+
+    .site-nav a:hover,
+    .header-contact:hover {
+        color: #1f502d;
+    }
+
+    .header-contact {
+        white-space: nowrap;
+    }
+
+    @media (max-width: 640px) {
+        .site-header {
+            display: grid;
+            justify-items: center;
+            text-align: center;
+            gap: 0.65rem;
+            padding: 1rem;
+        }
+
+        .site-nav {
+            margin: 0;
+            gap: 0.65rem 1rem;
+        }
+
+        .site-nav a,
+        .header-contact {
+            font-size: 0.9rem;
+        }
+    }
+}
